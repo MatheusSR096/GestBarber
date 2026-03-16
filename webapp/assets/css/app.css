@@ -334,7 +334,6 @@ form[style*="display:inline"] {
   gap: 8px;
   flex-wrap: nowrap;
   justify-content: flex-start;
-  padding-bottom: 0;
 }
 
 .table tr {
@@ -377,6 +376,26 @@ form[style*="display:inline"] {
 .field {
   display: grid;
   gap: 6px;
+}
+
+.service-options {
+  gap: 4px;
+}
+
+.service-option {
+  display: grid;
+  grid-template-columns: 1fr 18px;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.service-option span {
+  min-width: 0;
+}
+
+.service-option input[type="checkbox"] {
+  justify-self: end;
 }
 
 .field label {

@@ -117,9 +117,9 @@
             </div>
             <div class="field">
               <label>Servicos</label>
-              <div class="grid" data-servicos-lista style="gap: 8px;">
+              <div class="grid service-options" data-servicos-lista>
                 <% for (Servico s : servicos) { %>
-                  <label style="display:flex;align-items:center;gap:8px;justify-content:space-between;white-space:nowrap;">
+                  <label class="service-option">
                     <span><%= s.getNomeServico() %> (<%= s.getDuracaoMinutosServico() %> min)</span>
                     <input type="checkbox" name="servicoIds" value="<%= s.getIdServico() %>" />
                   </label>

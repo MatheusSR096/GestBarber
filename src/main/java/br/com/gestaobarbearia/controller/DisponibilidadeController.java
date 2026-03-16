@@ -230,16 +230,6 @@ public class DisponibilidadeController extends HttpServlet {
         return semAcento.trim().toLowerCase();
     }
 
-    private LocalTime roundUpToNextMinutes(LocalTime time, int step) {
-        int minute = time.getMinute();
-        int mod = minute % step;
-        if (mod == 0) {
-            return time;
-        }
-        int add = step - mod;
-        return time.plusMinutes(add).withSecond(0).withNano(0);
-    }
-
     private String toJson(List<Map<String, Object>> dias) {
         StringBuilder sb = new StringBuilder("[");
         for (int i = 0; i < dias.size(); i++) {

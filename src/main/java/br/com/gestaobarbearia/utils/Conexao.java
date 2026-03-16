@@ -6,9 +6,9 @@ import java.sql.SQLException;
 
 public class Conexao {
 
-    private static final String DEFAULT_URL = "";
-    private static final String DEFAULT_USUARIO = "";
-    private static final String DEFAULT_SENHA = "";
+    private static final String DEFAULT_URL = "jdbc:mysql://localhost:3306/gestbarber";
+    private static final String DEFAULT_USUARIO = "admin1519";
+    private static final String DEFAULT_SENHA = "admin1519";
     private static final String DEFAULT_DRIVER = "com.mysql.cj.jdbc.Driver";
 
     private Conexao() {

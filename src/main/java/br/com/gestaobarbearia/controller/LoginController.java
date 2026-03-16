@@ -44,13 +44,11 @@ public class LoginController extends HttpServlet {
             boolean isJson = contentType != null && contentType.contains("application/json");
 
             if (isJson) {
-                // Modo JSON (AJAX/Fetch)
                 java.util.Scanner s = new java.util.Scanner(request.getInputStream(), "UTF-8").useDelimiter("\\A");
                 String jsonPayload = s.hasNext() ? s.next() : "";
                 email = extractValue(jsonPayload, "email");
                 senha = extractValue(jsonPayload, "senha");
             } else {
-                // Modo Formulário Tradicional
                 email = request.getParameter("email");
                 senha = request.getParameter("senha");
             }
